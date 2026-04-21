@@ -1,0 +1,7 @@
+version: "3"
+agent:
+    authtoken: 3CcBUh59ZPKoyKohFU93XKDEWzm_7wsFiZwuKgAmbMaYvJGqo
+tunnels:
+    mcp:
+        proto: http
+        addr: 8001
